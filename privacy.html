@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            margin: 0;
+            padding: 24px;
+            line-height: 1.65;
+            background-color: #ffffff;
+            color: #222;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        h2 {
+            margin-top: 28px;
+            font-size: 20px;
+        }
+        h3 {
+            margin-top: 20px;
+            font-size: 17px;
+        }
+        p, li {
+            margin-top: 12px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .date {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<h1>Privacy Policy</h1>
+<p class="date">Last updated: December 2026</p>
+
+<p>
+This privacy policy applies to all mobile applications published by Pedro
+Moitinho.
+</p>
+
+<h2>Accounts</h2>
+<p>
+None of these apps require creating an account or logging in.
+</p>
+
+<h2>Data Collection</h2>
+<p>
+We do not collect your name, email address, contacts or location, and none of these apps ask you to sign in. None of the apps use advertising, tracking, or third-party analytics SDKs of any kind. Nothing is sold. The few technical data each app does use are described below.
+</p>
+
+<h2>Usage Statistics (Public Domain Books)</h2>
+<p>
+The Public Domain Books app counts, on your device, how many times it was
+opened each day, how long it stayed open, which books were opened and in
+which of the book's languages, for each book whether a reading plan was
+active, and whether you reached the end of a book (counted once per book).
+It also keeps anonymous counts of screens opened and buttons tapped in the app, never linked to you.
+Shortly after you open or finish a book or one of those counts changes, and when you leave the app (at most
+about once a minute, and only while you are online), it sends the counts made
+since its last report to our server, together with the date, the platform (iOS or
+Android), the app version and the app's language. That is all a report
+contains: no name, account, device identifier, advertising identifier or
+location, and nothing about where you are in a book, what you highlight or
+note, or what you search for.
+</p>
+<p>
+Our server adds each report to daily totals shared by everyone on the same
+platform, app version and language, and does not keep the report itself. The
+request is sent with the same temporary session the app already uses to
+download books; our server uses it only to confirm that the request comes
+from the app and to limit how often reports can be sent, and does not store
+it with the statistics, which cannot be linked back to you or your device.
+Like every request to our servers, it is recorded for a limited time in our hosting
+provider's technical logs (for example, the time and the IP address).
+</p>
+<p>
+If a report cannot be sent, the counts wait on your device for up to four
+days and are then discarded. They are not included in your device backups.
+The other apps do not send usage statistics.
+</p>
+
+<h2>Protecting the Map and the Scores (Bíblia e Hinário CCB)</h2>
+<p>
+From version 3.24, the app shows our server that it is the genuine app before it receives the key that opens the map of prayer houses and the hymn scores. For this it uses a random number created on your device, which is not your device's identifier or an advertising identifier and says nothing about who you are.
+</p>
+<p>
+On iPhone and iPad, the check uses Apple's App Attest. Our server keeps the random number, a public key created by your device for this app only, and a counter that prevents the same proof from being used twice. They are deleted about 13 months after the last use. The random number stays in your device's secure storage even if you delete the app, so that a new installation on the same device is recognized; it is not included in backups.
+</p>
+<p>
+On Android, the check uses Google Play Integrity. Google receives the request and information about the device and the app, under its own privacy policy, and tells our server whether the app is genuine. Our server does not store the random number.
+</p>
+<p>
+To prevent abuse, our server counts requests per hour using coded values made from the random number and from the IP address. The codes change every hour and are deleted after about three hours. We also keep daily totals of how many checks worked or failed, with nothing about any device, for 90 days. We do not keep a record of what you open or read in the app.
+</p>
+<p>
+If the check cannot be done, the Bible and the hymns work as usual.
+</p>
+
+<h2>Narration Voice (Bíblia e Hinário CCB)</h2>
+<p>
+The natural voice that reads the Bible aloud runs on your device: the text you listen to is not sent to anyone. The voice file (about 63 MB) is downloaded from Hugging Face, a public host of voice models. The download may start by itself after you open the Bible in a language that has this voice. Hugging Face receives your IP address, the app version and whether the device runs iOS or Android, as any website would, under its own privacy policy (huggingface.co/privacy). You can use your device's own voice instead.
+</p>
+
+<h2>Content Downloads</h2>
+<p>
+The apps download content from our own servers. The requests carry no name or account; in Bíblia e Hinário CCB they also carry the check described above. Our servers count downloads only in aggregate, without identifying who made them.
+Like any web service, our hosting providers (Supabase and Vercel)
+automatically keep standard request logs &mdash; which include the IP address,
+the file requested and an approximate location &mdash; for a limited time (up to about 90 days).
+We do not use these logs to identify anyone, link them to other data, or
+share them. Core functionality works offline once content has been
+downloaded.
+</p>
+
+<h2>On-Device and Your Own Cloud Storage</h2>
+<p>
+Some features may store data only on your device, or in your own personal
+cloud account (such as iCloud), to which we have no access.
+</p>
+
+<h2>Third-Party Content and Location</h2>
+<p>
+Some features may display content from third-party services (such as video
+streaming or maps); the privacy policies of those services apply when you
+use them. If a feature uses your location, it is used only on your device
+and is never sent to us.
+</p>
+
+<h2>Book Requests (Public Domain Books)</h2>
+<p>
+What you send on our book request page (the book, the language, an optional
+note and your email address) is used only to answer you and to understand
+what readers want. The request text, never your email address, is processed
+by Anthropic&rsquo;s Claude API to help prepare the reply. A record of the
+request, without your email address, is kept on our servers (Vercel and
+Supabase). Your email address stays in our support inbox.
+</p>
+<p>
+In the Public Domain Books app, &ldquo;Request translation&rdquo; on a book we
+already have sends only the book, the language and the platform (iOS or
+Android), with the same temporary session the app uses to download books. Our
+server adds one to that book&rsquo;s count on the public list of upcoming
+editions. So that each device counts only once, it keeps, with the book, the
+language and the date, a one-way coded value derived from the app&rsquo;s random
+installation identifier. It keeps no name, email address or IP address with the
+vote. If you then choose to add details or your email address, the request page
+described above applies.
+</p>
+
+<h2>Support and Report Forms</h2>
+<p>
+Forms on this site send only what you type, plus basic technical context
+(such as app version and platform), to the developer's email inbox.
+</p>
+
+<section lang="pt-BR">
+<h2>Em português: Bíblia e Hinário CCB</h2>
+<p>
+Não coletamos seu nome, e-mail, contatos nem localização, e nenhum destes aplicativos pede cadastro. Nenhum deles usa publicidade, rastreamento ou ferramentas de análise de terceiros. Nada é vendido. Os poucos dados técnicos que cada aplicativo usa estão descritos abaixo.
+</p>
+
+<h3>Proteção do mapa e das partituras</h3>
+<p>
+A partir da versão 3.24, o aplicativo mostra ao nosso servidor que é o aplicativo verdadeiro antes de receber a chave que abre o mapa das casas de oração e as partituras. Para isso usa um número aleatório criado no seu aparelho, que não é o identificador do aparelho nem o de publicidade e não diz quem você é.
+</p>
+<p>
+No iPhone e no iPad, a verificação usa o App Attest, da Apple. Nosso servidor guarda o número aleatório, uma chave pública que o seu aparelho cria só para este aplicativo e um contador que impede usar a mesma prova duas vezes. Eles são apagados cerca de 13 meses depois do último uso. O número aleatório continua na área segura do aparelho mesmo se você apagar o aplicativo, para que uma nova instalação no mesmo aparelho seja reconhecida; ele não entra em backups.
+</p>
+<p>
+No Android, a verificação usa o Google Play Integrity. O Google recebe o pedido e informações do aparelho e do aplicativo, conforme a política de privacidade dele, e diz ao nosso servidor se o aplicativo é verdadeiro. Nosso servidor não guarda o número aleatório.
+</p>
+<p>
+Para evitar abuso, nosso servidor conta os pedidos por hora com códigos feitos a partir do número aleatório e do endereço IP. Os códigos mudam a cada hora e são apagados depois de cerca de três horas. Também guardamos, por 90 dias, totais diários de quantas verificações deram certo ou errado, sem nada sobre nenhum aparelho. Não registramos o que você abre ou lê no aplicativo.
+</p>
+<p>
+Se a verificação não puder ser feita, a Bíblia e os hinos funcionam normalmente.
+</p>
+
+<h3>Voz da narração</h3>
+<p>
+A voz natural que lê a Bíblia funciona no seu aparelho: o texto que você ouve não é enviado a ninguém. O arquivo da voz (cerca de 63 MB) é baixado do Hugging Face, um serviço público de modelos de voz. O download pode começar sozinho depois que você abre a Bíblia num idioma que tem essa voz. O Hugging Face recebe o seu endereço IP, a versão do aplicativo e se o aparelho é iOS ou Android, como qualquer site, conforme a política de privacidade dele (huggingface.co/privacy). Se preferir, use a voz do próprio aparelho.
+</p>
+
+<h3>Download de conteúdo</h3>
+<p>
+Os aplicativos baixam conteúdo dos nossos servidores. Os pedidos não levam nome nem conta; no Bíblia e Hinário CCB levam também a verificação descrita acima. Contamos os downloads só no total, sem identificar quem os fez.
+</p>
+<p>
+Como em qualquer serviço na internet, nossos provedores de hospedagem (Supabase e Vercel) guardam automaticamente registros técnicos dos pedidos, com o endereço IP, o arquivo pedido e uma localização aproximada, por tempo limitado (até cerca de 90 dias). Não usamos esses registros para identificar ninguém.
+</p>
+</section>
+
+<h2>Contact</h2>
+<p>
+Questions about this policy can be sent to
+<strong>bibliahinarioccb@gmail.com</strong>.
+</p>
+
+</div>
+</body>
+</html>
